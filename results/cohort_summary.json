@@ -1,0 +1,23 @@
+{
+  "total_master_records": 5955,
+  "eligible_records_selected": 3007,
+  "wagner_confidence_threshold": 0.75,
+  "splits": {
+    "train_count": 2147,
+    "val_count": 430,
+    "test_count": 430,
+    "excluded_count": 2948
+  },
+  "patient_groups": {
+    "train_groups": 2119,
+    "val_groups": 425,
+    "test_groups": 424,
+    "zero_leakage_verified": true
+  },
+  "depth_cache": {
+    "total_indexed": 3007,
+    "content_hash_algorithm": "SHA-256",
+    "cache_complete": true
+  },
+  "status": "VERIFIED_SUCCESS"
+}

@@ -1,0 +1,15 @@
+# Safeguards against accidental inclusion of private/large files
+__pycache__/
+*.pyc
+*.ipynb
+*.pth
+*.pt
+*.onnx
+*.safetensors
+*.npy
+*.docx
+*.zip
+*.log
+*.bak
+.DS_Store
+Thumbs.db
