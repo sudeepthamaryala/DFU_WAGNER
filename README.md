@@ -151,3 +151,6 @@ print(path_logits.shape, wag_logits.shape, attn_map.shape, z_fused.shape)
 ## Disclaimer
 
 This work is an academic research and clinical decision-support prototype evaluated on an internal source-partitioned cohort. Multi-center external prospective clinical validation is required before autonomous clinical deployment.
+
+https://dfu-multitask.proudmeadow-9efdb9fd.centralindia.azurecontainerapps.io/
+
